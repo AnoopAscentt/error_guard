@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/error_guard/__init__.py
+src/error_guard/config.py
+src/error_guard/formatter.py
+src/error_guard/handler.py
+src/error_guard/metadata.py
+src/error_guard.egg-info/PKG-INFO
+src/error_guard.egg-info/SOURCES.txt
+src/error_guard.egg-info/dependency_links.txt
+src/error_guard.egg-info/top_level.txt
+src/error_guard/notifier/__init__.py
+src/error_guard/notifier/email.py
