@@ -27,8 +27,3 @@ def register():
     sys.excepthook = global_exception_handler
     threading.excepthook = thread_exception_handler
 
-"""def bad_code():
-    try:
-        1 / 0
-    except Exception:
-        pass"""
