@@ -11,3 +11,4 @@ src/error_guard.egg-info/dependency_links.txt
 src/error_guard.egg-info/top_level.txt
 src/error_guard/notifier/__init__.py
 src/error_guard/notifier/email.py
+tests/test_handler.py

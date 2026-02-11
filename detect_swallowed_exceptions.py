@@ -63,11 +63,11 @@ def main():
         errors.extend(scan_file(file))
 
     if errors:
-        print("\n❌ Swallowed exceptions detected:\n")
+        print("\n Swallowed exceptions detected:\n")
         print("\n".join(errors))
         sys.exit(1)
 
-    print("✅ No swallowed exceptions found")
+    print("No swallowed exceptions found")
 
 
 if __name__ == "__main__":
